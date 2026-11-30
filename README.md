@@ -20,3 +20,7 @@ Open `http://127.0.0.1:8000/docs` for the interactive API page. Send a `POST /fe
 ```
 
 The expected fee is `2.00`. The `/health` endpoint returns a simple status for later deployment checks.
+
+## Continuous integration
+
+This repository is used for a hands-on Jenkins pipeline exercise. The pipeline checks out the code and installs the application dependencies.
