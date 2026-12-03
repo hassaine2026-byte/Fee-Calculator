@@ -24,3 +24,5 @@ The expected fee is `2.00`. The `/health` endpoint returns a simple status for l
 ## Continuous integration
 
 This repository is used for a hands-on Jenkins pipeline exercise. The pipeline checks out the code, installs the application dependencies, and runs HTTP smoke checks against the health and fee endpoints.
+--
+demo example
