@@ -1,6 +1,6 @@
 # Fee Calculator
 
-A small fictional transaction-fee API that will serve as the application payload for the hands-on implementation lab.
+A FastAPI service that calculates transaction fees.
 
 It calculates a fee from a transaction amount and percentage rate using decimal arithmetic, then rounds to cents. All examples are fictional.
 
@@ -23,6 +23,4 @@ The expected fee is `2.00`. The `/health` endpoint returns a simple status for l
 
 ## Continuous integration
 
-This repository is used for a hands-on Jenkins pipeline exercise. The pipeline checks out the code, installs the application dependencies, and runs HTTP smoke checks against the health and fee endpoints.
---
-Test1
+Jenkins checks out the source code, installs dependencies, and runs HTTP smoke checks against the health and fee endpoints. After the checks pass, Jenkins builds a Docker image, publishes it to GitHub Container Registry, and triggers deployment to UAT.
