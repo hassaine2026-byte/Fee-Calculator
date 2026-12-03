@@ -56,5 +56,12 @@ pipeline {
                 }
             }
         }
+        stage('Trigger UAT deployment') {
+            steps {
+                build job: '/Deploy to UAT',
+                    parameters: [string(name: 'IMAGE_BUILD', value: env.BUILD_NUMBER)],
+                    wait: false
+            }
+        }
     }
 }
